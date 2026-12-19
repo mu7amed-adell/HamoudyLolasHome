@@ -6,6 +6,7 @@ Each checkpoint is a Git commit of `Apartment.blend` plus a folder in `checkpoin
 |---|---|---|---|
 | 001 | 2026-12-19 | [Base apartment](checkpoints/001-base-apartment/README.md) | All rooms at real measurements, windows (arched in reception), bedroom balcony, HDF and tile floors |
 | 002 | 2026-12-19 | [Reception & kitchen floors and lights](checkpoints/002-reception-kitchen-floors/README.md) | SPC walnut 18×122 in reception and corridor, 20×20 fish-scale tiles in kitchen, 8 ceiling lights |
+| 003 | 2026-12-19 | [Kitchen](checkpoints/003-kitchen/README.md) | Full kitchen with real fridge, dishwasher and cooker, walk-in storage, broom cupboard, cupboards to the ceiling |
 
 ## Going back to a checkpoint
 
