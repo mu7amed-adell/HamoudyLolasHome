@@ -1,4 +1,4 @@
-# Checkpoint 004 — Kitchen refined, ceilings, measurement sheet
+# Checkpoint 004 — Kitchen refined, ceilings
 
 **Date:** 2026-12-19
 
@@ -8,7 +8,6 @@
 - **Ceilings:** every room has a white ceiling at 280 cm (see-through from above, so the plan can still be viewed from the top), and the 8 ceiling lights have round downlight fittings.
 - **Cooker wall:** the cooker is centred, with a 25.3 cm space either side. Left: a 5 cm corner filler and a 20 cm oil / bottle pull-out with 3 steel baskets (clears the dishwasher handle). Right: a 25 cm 3-drawer unit. The 90 cm cupboard above the hood is centred over the cooker.
 - **Fridge wall:** the broom cupboard is removed. The fridge is the first unit from the corridor, followed by a 121.4 cm worktop run: a 60 cm 3-drawer unit and a 61.4 cm cupboard, with wall cupboards and the oak shelf above.
-- **Measurement sheet:** [drawings/kitchen-measurements.html](../../drawings/kitchen-measurements.html), a dimensioned plan, three wall elevations and schedules of every unit, appliance, height and clearance in cm. It matches the model at this checkpoint.
 
 ## Images
 
